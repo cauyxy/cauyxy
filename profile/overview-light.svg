@@ -1,4 +1,4 @@
-<svg width="840" height="214" viewBox="0 0 840 214" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Xinyu YANG's GitHub Activity: 513 stars, 8736 commits, 1029 PRs, 389 issues.">
+<svg width="840" height="214" viewBox="0 0 840 214" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Xinyu YANG's GitHub Activity: 513 stars, 8769 commits, 1030 PRs, 389 issues.">
   <title>Xinyu YANG's GitHub Overview</title>
   <defs>
     <clipPath id="lang-bar-clip">
@@ -66,7 +66,7 @@
       <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z" />
     </svg>
     <text x="19" y="10.5" class="kpi-label">Commits</text>
-    <text x="0" y="39" class="kpi-value">8.7k</text>
+    <text x="0" y="39" class="kpi-value">8.8k</text>
   </g>
 
   <!-- KPI 3: Pull Requests -->
@@ -91,7 +91,7 @@
   <!-- Left Footer -->
   <line x1="24" y1="175" x2="387" y2="175" stroke="#eaeef2" />
   <text x="24" y="196" class="meta">Contributed to 12 repos</text>
-  <text x="387" y="196" text-anchor="end" class="meta">107 followers</text>
+  <text x="387" y="196" text-anchor="end" class="meta">108 followers</text>
 
   <!-- Right Card: Top Languages -->
   <rect x="428.5" y="0.5" width="411" height="213" rx="10" fill="#ffffff" stroke="#d1d9e0" />
